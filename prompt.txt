@@ -1,0 +1,1 @@
+Agents write one sentence, in the voice of a git commit message, explaining why production broke on Monday morning.
